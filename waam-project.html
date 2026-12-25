@@ -7,12 +7,12 @@
   <meta name="description" content="Design and research project on the development of a Wire Arc Additive Manufacturing system using MAG welding technology, including control-system development, thermo-mechanical simulation and experimental validation.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20260811">
+  <link rel="stylesheet" href="style.css?v=20261225">
   <style>
     /* WAAM PROJECT PAGE CORE STYLES
        Kept inside this HTML so GitHub Pages does not depend on a newer style.css. */
     .waam-story-page{
-      background:#f7f3eb;
+      background:var(--beige-2);
       color:var(--ink);
     }
     .waam-story-page .site-nav{
@@ -56,7 +56,7 @@
       letter-spacing:-.045em;
       max-width:1000px;
       margin:0 0 24px;
-      color:var(--choc);
+      color:var(--ink);
     }
 
     .waam-layout{
@@ -73,7 +73,7 @@
     }
     .waam-content-block,
     .waam-figure-block{
-      background:#fff;
+      background:var(--white);
       border:1px solid var(--rule);
     }
     .waam-content-block{
@@ -109,7 +109,7 @@
       width:100%;
       display:block;
       object-fit:contain;
-      background:#fff;
+      background:var(--white);
     }
     .waam-figure-one img{ aspect-ratio:5 / 6; }
     .waam-figure-two img{ aspect-ratio:3 / 2; }
@@ -130,7 +130,7 @@
     }
     .waam-highlight-grid div{
       border:1px solid var(--rule);
-      background:#f7f3eb;
+      background:var(--beige-2);
       padding:16px;
       display:grid;
       grid-template-columns:38px 1fr;
@@ -152,7 +152,7 @@
       margin-top:22px;
     }
     .waam-process-flow span{
-      background:#f7f3eb;
+      background:var(--beige-2);
       border:1px solid var(--rule);
       padding:8px 10px;
       font-family:var(--font-mono);
@@ -160,7 +160,7 @@
     }
     .waam-process-flow b{ color:var(--brown); }
 
-    .waam-sim-continued{ background:#efe5d4; }
+    .waam-sim-continued{ background:var(--choc-2); }
     .waam-result-grid{
       display:grid;
       grid-template-columns:repeat(3,1fr);
@@ -168,7 +168,7 @@
       margin:24px 0;
     }
     .waam-result-card{
-      background:#fff;
+      background:var(--white);
       border:1px solid var(--rule);
       padding:20px;
       min-height:145px;
@@ -193,7 +193,7 @@
       margin-top:26px;
     }
     .waam-experiment-grid > div{
-      background:#f7f3eb;
+      background:var(--beige-2);
       border:1px solid var(--rule);
       padding:20px;
     }
@@ -311,7 +311,7 @@
       margin: 0;
       padding: 17px 20px;
       background: var(--choc);
-      color: var(--white);
+      color: var(--ink);
       border: 1px solid var(--choc);
     }
     .waam-contribution .waam-intro-label {
@@ -369,8 +369,8 @@
       bottom: 14px;
       z-index: 3;
       padding: 7px 10px;
-      background: rgba(43,24,16,.88);
-      color: var(--white);
+      background: rgba(17,17,19,.88);
+      color: var(--ink);
       font-family: var(--font-mono);
       font-size: .66rem;
       letter-spacing: .04em;
@@ -416,6 +416,32 @@
         padding-bottom: 14px;
       }
     }
+    /* Permanent dark theme, matching the main portfolio. */
+    .waam-story-page {
+      color-scheme: dark;
+      background: radial-gradient(ellipse at 10% 0%, #b78c6018, transparent 42%), var(--choc);
+    }
+    .waam-story-title h1 { font-size: clamp(2.2rem, 5vw, 4.5rem); line-height: 1.08; color: var(--ink); overflow-wrap: anywhere; }
+    .waam-story-kicker, .waam-block-label { color: var(--accent); }
+    .waam-content-block, .waam-figure-block, .waam-intro-overview { border-radius: 16px; min-width: 0; }
+    .waam-intro-overview { background: var(--white); }
+    .waam-intro-panel, .waam-contribution, .waam-intro-photo, .waam-result-card,
+    .waam-highlight-grid div, .waam-experiment-grid > div { border-radius: 12px; }
+    .waam-process-flow span { border-radius: 20px; }
+    .waam-figure-block img { background: #fff; border-radius: 8px; }
+    .waam-story-nav .brand { color: var(--ink); }
+    .waam-story-nav .brand small { display: none; }
+    .waam-story-nav .waam-nav-actions { font-family: var(--font-body); color: var(--ink-soft); flex-wrap: wrap; }
+    .waam-nav-actions a:last-child { border: 1px solid var(--rule); border-radius: 24px; padding: 8px 14px; }
+    .waam-story-footer { color: var(--ink-soft); }
+    .waam-intro-photo figcaption { color: #f5eee5; }
+    @media (max-width: 640px) {
+      .waam-story-nav .nav-inner { padding: 12px; gap: 8px; flex-wrap: wrap; }
+      .waam-story-title h1 { font-size: clamp(2rem, 8vw, 3rem); }
+      .waam-content-block, .waam-intro-overview { padding: 18px; }
+      .waam-nav-actions a:last-child { padding: 6px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .waam-intro-slide { transition: none; } }
   </style>
 </head>
 <body class="waam-story-page">

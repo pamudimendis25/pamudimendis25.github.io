@@ -49,25 +49,3 @@ document.addEventListener('DOMContentLoaded', function () {
   }
 });
 
-// Persistent, accessible color theme.
-(function () {
-  var root = document.documentElement;
-  var saved;
-  try { saved = localStorage.getItem('pamudi-theme'); } catch(e) {}
-  function apply(theme) {
-    root.dataset.theme = theme;
-    var button = document.querySelector('.theme-toggle');
-    if (button) {
-      button.textContent = theme === 'dark' ? '☀' : '☾';
-      button.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
-      button.setAttribute('aria-pressed', String(theme === 'light'));
-    }
-  }
-  apply(saved === 'light' ? 'light' : 'dark');
-  var button = document.querySelector('.theme-toggle');
-  if (button) button.addEventListener('click', function () {
-    var next = root.dataset.theme === 'light' ? 'dark' : 'light';
-    apply(next);
-    try { localStorage.setItem('pamudi-theme', next); } catch(e) {}
-  });
-})();
