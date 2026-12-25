@@ -8,6 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Conference presentation photograph */
+.pub-card.pub-featured { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 24px; align-items: center; }
+.pub-featured figure { margin: 0; min-width: 0; }
+.pub-featured figure img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.pub-featured figcaption { margin-top: 8px; font-size: .82rem; text-align: center; color: #d8b88a; }
+@media (max-width: 760px) { .pub-card.pub-featured { grid-template-columns: minmax(0, 1fr); } }
+</style>
 </head>
 <body>
 <nav class="site-nav">
@@ -350,13 +358,19 @@
     <p class="section-sub">Conference publications and technical certifications.</p>
 
     <div class="dim-head"><span class="tick"></span><span class="line"></span><span class="label">Publications</span><span class="line"></span><span class="tick"></span></div>
-    <div class="pub-card">
+    <div class="pub-card pub-featured">
+      <div>
       <h3>Towards Sustainable Metal Additive Manufacturing Using a Low-Cost MAG-Based WAAM System</h3>
-      <div class="pub-meta">Full Paper &middot; Accepted &mdash; 22nd Global Conference on Sustainable Manufacturing, Sept 2026</div>
-      <p>Accepted for presentation at the 22nd Global Conference on Sustainable Manufacturing.</p>
+      <div class="pub-meta">Full Paper &middot; Presented &mdash; 22nd Global Conference on Sustainable Manufacturing, Sept 2026</div>
+      <p>Presented at the 22nd Global Conference on Sustainable Manufacturing (GCSM 2026). To be published in Springer&rsquo;s <em>Lecture Notes in Mechanical Engineering</em>.</p>
       <div style="margin-top:14px;">
         <a class="btn btn-outline" href="assets/reports/gcsm.pdf" target="_blank" rel="noopener">View the Manuscript</a>
       </div>
+      </div>
+      <figure>
+        <img src="assets/gcsm.jpg" alt="Pamudi Mendis presenting at GCSM 2026" loading="lazy">
+        <figcaption>Presenting at GCSM 2026</figcaption>
+      </figure>
     </div>
 
     <div class="pub-card">
@@ -370,8 +384,8 @@
 
     <div class="pub-card">
       <h3>Design and Modelling of a Closed-Loop Liquid Cooling System for Thermal Management of Wire Arc Additive Manufacturing (WAAM) Substrates Using MATLAB Simulink</h3>
-      <div class="pub-meta">Extended Abstract &middot; Accepted &mdash; 19th UK Heat Transfer Conference, Sept 2026</div>
-      <p>Accepted for presentation at the 19th UK Heat Transfer Conference, September 2026.</p>
+      <div class="pub-meta">Extended Abstract &middot; Presented &mdash; 19th UK Heat Transfer Conference, Sept 2026</div>
+      <p>Presented at the 19th UK Heat Transfer Conference, September 2026.</p>
       <div style="margin-top:14px;">
         <a class="btn btn-outline" href="assets/reports/ukhtc.pdf" target="_blank" rel="noopener">View the Manuscript</a>
       </div>
